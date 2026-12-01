@@ -40,5 +40,5 @@ reused, so the site stays original (assignment rule).
 
 - Photo: not received yet. Until then the capsule stays empty in the
   prototype; no stock or AI-generated photo will be used.
-- The intro sentence in the mockup is a draft by AI; the author must
-  replace or approve it.
+- The intro sentence in the mockup was drafted by AI and approved by the
+  author on 2026-12-01.

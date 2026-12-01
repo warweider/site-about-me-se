@@ -10,6 +10,14 @@ Items marked "TO CONFIRM" are not published until the author answers.
 - ru: Акшабаев Эмиль
 - kk: Акшабаев Эмиль (same spelling as Russian, confirmed by the author)
 
+## Intro (home page)
+
+- ru: "Студент 3 курса KBTU, «Информационные системы». Делаю фронтенд учебных
+  проектов, играю в футбол и волонтёрю."
+- Drafted by AI, approved by the author on 2026-12-01. kk and en versions
+  are translated later and reviewed by the author.
+- City shown on the site: Almaty, Kazakhstan (city only, no address).
+
 ## Education
 
 - KBTU, Information Systems, 3rd year.
