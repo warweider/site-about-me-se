@@ -1,0 +1,45 @@
+# Product backlog
+
+Priorities use MoSCoW (Must, Should, Could, Won't). IDs link to
+[requirements.md](requirements.md).
+
+## Iteration 1 (1-3 Dec 2026): requirements, design, prototype
+
+| # | Item | Links | Priority | Status |
+|---|------|-------|----------|--------|
+| 1 | Requirements, user stories, acceptance criteria | T1 | Must | Done (draft) |
+| 2 | Content inventory, privacy classification, risk assessment | T2, NFR-04 | Must | To do |
+| 3 | Sitemap, desktop and mobile wireframes | T3 | Must | To do |
+| 4 | Diagrams (sequence, component) in Mermaid | T3 | Must | To do |
+| 5 | Save initial generation prompt and first output | T4 | Must | To do |
+| 6 | Page template, navigation, all sections in English | FR-01, FR-04..FR-09, FR-14 | Must | To do |
+| 7 | Build script: content/*.json to /kk/, /ru/, /en/ | FR-02, NFR-07 | Must | To do |
+| 8 | Language switcher keeping the current page | FR-03 | Must | To do |
+| 9 | Upload prototype to InfinityFree, check HTTPS | NFR-05 | Must | To do |
+
+## Iteration 2 (4-6 Dec 2026): translation, quality, launch
+
+| # | Item | Links | Priority | Status |
+|---|------|-------|----------|--------|
+| 10 | Full kk and ru content, metadata, validation messages | FR-02, NFR-09 | Must | To do |
+| 11 | Contact form: client validation and mailto draft | FR-10, FR-11 | Should | To do |
+| 12 | Privacy statement in 3 languages | FR-12 | Must | To do |
+| 13 | Responsive layout and accessibility pass | NFR-01, NFR-03 | Must | To do |
+| 14 | Light/dark theme | FR-13 | Could | To do |
+| 15 | At least 12 tests, traceability table, manual test with another person | T6 | Must | To do |
+| 16 | Agentic code review and fixes | T7 | Must | To do |
+| 17 | Final deploy, tag v1.0, reflection, submission files | T8 | Must | To do |
+
+## Won't (this release)
+
+- Login, database, server-side mail, blog, analytics.
+
+## Change notes per checkpoint
+
+| Checkpoint | Date | Feedback | What changed |
+|------------|------|----------|--------------|
+| #1 Requirements | TBD | TBD | TBD |
+| #2 Design | TBD | TBD | TBD |
+| #3 Prototype | TBD | TBD | TBD |
+| #4 Quality | TBD | TBD | TBD |
+| #5 Launch | TBD | TBD | TBD |
