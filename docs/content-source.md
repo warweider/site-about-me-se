@@ -4,6 +4,12 @@ Single source of truth for facts on the site. Provided by the author on
 2026-12-01. AI must not add facts that are not listed here.
 Items marked "TO CONFIRM" are not published until the author answers.
 
+## Name
+
+- en: Akshabayev Emil
+- ru: Акшабаев Эмиль
+- kk: Акшабаев Эмиль (same spelling as Russian, confirmed by the author)
+
 ## Education
 
 - KBTU, Information Systems, 3rd year.
@@ -21,19 +27,34 @@ Items marked "TO CONFIRM" are not published until the author answers.
 
 ## Hobbies, achievements, extracurricular
 
-- Football: played in various youth leagues; individual awards such as
-  "Best Goalkeeper". TO CONFIRM: league or tournament names, years.
+- Football: plays football and took part in national-level (republican)
+  tournaments. Publish only this wording (author's decision 2026-12-01).
 - Volunteer at the Almaty Marathon, twice, with certificates.
   TO CONFIRM: years. The certificate image is NOT published (contains name
   and possibly IDs).
-- Helped run school events in two languages. TO CONFIRM: which languages.
+- Helped run school events in two languages: Russian and Kazakh.
 
 ## Projects (both are study projects)
 
-- "FAKE" online store, study project. TO CONFIRM: description, tech stack,
-  safe public link (GitHub repo or demo).
-- Website for volunteer work, study project. TO CONFIRM: description,
-  tech stack, safe public link.
+### Fake (team study project)
+
+- Link: https://github.com/gatiyatullin-ibragim/Fake (public repo, checked)
+- What it is: online store of "fake" (concept) clothing; key feature is AI
+  recommendations based on what the user viewed before.
+- Author's role: frontend part, the main menu and the overall site design.
+- Stack (from the repo): Angular (frontend), Django + Django REST Framework
+  (backend).
+
+### Volunteer platform (team study project)
+
+- Link: https://github.com/saltanatkubiyeva/volunteer-platform (public repo, checked)
+- Stack (from the repo): Flask, HTML, CSS, JavaScript.
+- Author's role (author's own text): "Testing, analytics & integration".
+  Did most of the frontend: home page, event catalogue with filters, event
+  pages, organization and volunteer profiles, global search, public
+  statistics and page redesign. Built calendar and map views of events,
+  community requests and the theme system (light, dark or system theme saved
+  for the user). Worked on translations (en, ru, kk) and automated tests.
 
 ## Future plans
 
