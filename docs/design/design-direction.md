@@ -26,6 +26,7 @@ reused, so the site stays original (assignment rule).
 
 ## Our additions
 
+- Logo: "EA" initials (changed from "Emil A." on 2026-12-02 at the author's request).
 - Language switcher (KK / RU / EN) as pills in the header.
 - Light/dark theme toggle (FR-13); dark theme inverts the palette.
 - Mobile: name wraps to two lines, menu collapses into a button.
