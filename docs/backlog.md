@@ -21,7 +21,7 @@ Priorities use MoSCoW (Must, Should, Could, Won't). IDs link to
 
 | # | Item | Links | Priority | Status |
 |---|------|-------|----------|--------|
-| 10 | Full kk and ru content, metadata, validation messages | FR-02, NFR-09 | Must | To do |
+| 10 | Full kk and ru content, metadata, validation messages | FR-02, NFR-09 | Must | Done, waiting for author's review |
 | 11 | Contact form: client validation and mailto draft | FR-10, FR-11 | Should | To do |
 | 12 | Privacy statement in 3 languages | FR-12 | Must | To do |
 | 13 | Responsive layout and accessibility pass | NFR-01, NFR-03 | Must | To do |
