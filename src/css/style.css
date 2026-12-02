@@ -1,7 +1,8 @@
 /* Personal website styles. Light theme by default, dark theme via
    [data-theme="dark"] or the system setting. */
 
-/* TODO (Day 3): add self-hosted Poppins (OFL) with @font-face here. */
+/* Fonts: system fonts only (see DD-03 in docs/design/architecture.md).
+   They support Cyrillic and all Kazakh letters and need no download. */
 
 :root {
   --bg: #f2f2f2;

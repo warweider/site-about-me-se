@@ -88,15 +88,20 @@ fail. This is stated in the privacy statement (AC-10).
 - Why: fewer risks for privacy and security (NFR-04, NFR-05). The mail limit
   of InfinityFree is checked on Day 3.
 
-### DD-03. Self-hosted Poppins font instead of Google Fonts link
+### DD-03. System fonts instead of a web font (changed on 2026-12-02)
 
-- Pros: visitors' IP addresses are not sent to Google; works if a CDN is
-  blocked.
-- Cons: about 60-100 KB of font files in the repo; updates are manual.
-- Only 2 weights (400, 500) and Latin + Cyrillic subsets are included to
-  keep the size small (NFR-06). Kazakh letters (ә, ғ, қ, ң, ө, ұ, ү, һ, і)
-  must be checked on Day 3; if Poppins lacks them, a fallback font is used
-  for body text.
+- First plan (Day 2): self-host Poppins (OFL) instead of linking Google
+  Fonts, so visitors' IP addresses are not sent to Google.
+- Problem found on Day 3: the Google Fonts API lists only `latin`,
+  `latin-ext` and `devanagari` subsets for Poppins. It has no Cyrillic, so
+  Russian and Kazakh text (ә, ғ, қ, ң, ө, ұ, ү, һ, і) would fall back to
+  another font and the pages would mix two fonts.
+- Chosen: the system font stack (`system-ui`, San Francisco, Segoe UI,
+  Roboto). Pros: full Cyrillic and Kazakh support, zero download (NFR-06),
+  no third party (NFR-04), nothing to license. Cons: the site looks slightly
+  different on macOS, Windows and Android.
+- Rejected alternative: self-hosting Inter (has Cyrillic). It adds about
+  100 KB and a manual update process for a small visual gain.
 
 ### DD-04. Plain HTML, CSS and JS with a tiny build script instead of a framework
 
@@ -110,11 +115,11 @@ fail. This is stated in the privacy statement (AC-10).
 
 | Component | Used for | Source | License | Status |
 |-----------|----------|--------|---------|--------|
-| Poppins font | All text | Google Fonts, Indian Type Foundry | SIL OFL 1.1 | Planned, Day 3 |
+| System fonts (system-ui) | All text | Visitor's operating system | Not distributed by the site | Used |
 | Tabler Icons (menu, close, moon, sun, arrow, mail) | UI icons, inline SVG | tabler.io/icons | MIT | Planned, Day 3 |
 | Tabler brand icons (GitHub, LinkedIn) | Contact links | tabler.io/icons | MIT; logos are trademarks of their owners, used only to link to the author's profiles | Planned, Day 3 |
 | Mermaid | Diagrams in docs only (rendered by GitHub) | mermaid.js.org | MIT | Used in docs, not on the site |
 
 No CSS framework, JS library, template or code from the style reference is
 used. The license text of each bundled asset will be stored next to it
-(`src/assets/fonts/OFL.txt`, `src/assets/icons/LICENSE`).
+(`src/assets/icons/LICENSE`).

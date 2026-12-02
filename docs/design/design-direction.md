@@ -32,9 +32,9 @@ reused, so the site stays original (assignment rule).
 
 ## Typography
 
-- Poppins (SIL Open Font License 1.1), self-hosted from the repo instead of
-  Google Fonts, so visitors' IP addresses are not sent to a third party.
-  Fallback: system-ui.
+- System fonts (system-ui). Poppins was planned first, but it has no
+  Cyrillic letters, so it cannot show Russian and Kazakh text. See DD-03 in
+  architecture.md.
 
 ## Open
 

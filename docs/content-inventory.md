@@ -34,7 +34,7 @@ All kk texts are reviewed by the author (fluent in Kazakh).
 | ID | Asset | Where used | Source | Owner / author | License | Status |
 |----|-------|-----------|--------|----------------|---------|--------|
 | M-01 | Author's photo | Home (capsule frame) | Author | TO CONFIRM: who took the photo | Author's own; permission from photographer if another person | Not received |
-| M-02 | Poppins font (woff2) | All pages | Google Fonts (downloaded, self-hosted) | Indian Type Foundry | SIL Open Font License 1.1 | To add on Day 3 |
+| M-02 | Font | All pages | System fonts of the visitor's device (Poppins dropped: no Cyrillic) | OS vendors | Not distributed by the site | Done |
 | M-03 | UI icons (menu, theme, arrow, mail) | Header, buttons | Tabler Icons (SVG copied inline) | Paweł Kuna and contributors | MIT | To add on Day 3 |
 | M-04 | GitHub and LinkedIn logos | Contacts | Tabler Icons brand set | Logos are trademarks of GitHub and LinkedIn | MIT (icon files); used only to link to the author's profiles | To add on Day 3 |
 | M-05 | Favicon "EA" initials | Browser tab | Made for this site | Author | Author's own | To do |
