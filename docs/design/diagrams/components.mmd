@@ -1,0 +1,31 @@
+flowchart LR
+    subgraph Source["Repository (source)"]
+        content["content/kk.json<br>content/ru.json<br>content/en.json<br><i>texts and metadata</i>"]
+        templates["src/templates/*.html<br><i>layout, header, footer</i>"]
+        css["src/css/style.css<br><i>tokens, light/dark theme</i>"]
+        js["src/js/<br>theme.js, menu.js,<br>lang.js, form.js"]
+        assets["src/assets/<br>fonts, icons, photo"]
+        build["scripts/build.mjs<br><i>Node, no dependencies</i>"]
+    end
+
+    subgraph Output["dist/ (uploaded to InfinityFree)"]
+        entry["index.html<br>language entry"]
+        pages["kk/ ru/ en/<br>6 pages each"]
+        static["css/ js/ assets/"]
+    end
+
+    content --> build
+    templates --> build
+    build --> entry
+    build --> pages
+    css --> static
+    js --> static
+    assets --> static
+
+    subgraph Browser
+        page["HTML page"]
+        store[("localStorage:<br>lang, theme")]
+    end
+    pages --> page
+    static --> page
+    page <--> store

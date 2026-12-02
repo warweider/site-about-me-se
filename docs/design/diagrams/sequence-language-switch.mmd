@@ -1,0 +1,25 @@
+sequenceDiagram
+    actor V as Visitor
+    participant B as Browser
+    participant S as InfinityFree (static files)
+    participant L as localStorage
+
+    V->>B: Opens the site root /
+    B->>S: GET /index.html
+    S-->>B: Language entry page
+    B->>L: read "lang"
+    alt saved language exists
+        L-->>B: "ru"
+        B->>S: GET /ru/index.html
+    else no saved language
+        L-->>B: null
+        B-->>V: Shows KK / RU / EN buttons
+        V->>B: Clicks "RU"
+        B->>S: GET /ru/index.html
+    end
+    S-->>B: Russian home page (lang="ru")
+    V->>B: On /ru/projects.html clicks "KK"
+    B->>L: write lang = "kk"
+    B->>S: GET /kk/projects.html
+    S-->>B: Same page in Kazakh (lang="kk")
+    B-->>V: Projects page in Kazakh

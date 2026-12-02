@@ -1,0 +1,18 @@
+sequenceDiagram
+    actor V as Visitor
+    participant F as Contact form (form.js)
+    participant M as Messages (data-* attributes)
+    participant E as Visitor's email app
+
+    V->>F: Fills name, email, message and clicks "Open email"
+    F->>F: validate(fields)
+    alt input is invalid
+        F->>M: get message for error code in current language
+        M-->>F: "Введите корректный email..."
+        F-->>V: Shows error next to the field, sets aria-invalid, focuses field
+    else input is valid
+        F->>F: build mailto: URL (encodeURIComponent)
+        F->>E: window.location = mailto URL
+        E-->>V: Draft to emilakshabayev10@gmail.com
+        Note over F,E: No data is sent to a server
+    end
