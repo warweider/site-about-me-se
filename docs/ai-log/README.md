@@ -8,3 +8,4 @@ Tool: Claude Code (desktop app). Model: Claude Opus 5.5.
 | 2 | 2026-12-01 | Planning (content questionnaire) | [02-questionnaire.md](02-questionnaire.md) |
 | 3 | 2026-12-01 | Planning (design direction) | [03-design-direction.md](03-design-direction.md) |
 | 4 | 2026-12-02 | Design (T3) | [04-design-t3.md](04-design-t3.md) |
+| 5 | 2026-12-02 | Implementation and debugging (T4) | [05-implementation-t4.md](05-implementation-t4.md) |
