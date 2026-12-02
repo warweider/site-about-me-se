@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 1400 980" font-family="Arial, sans-serif" font-size="13">
+  <title>Desktop wireframes: Home and Contact pages (1280 px)</title>
+  <rect width="1400" height="980" fill="#ffffff"/>
+  <text x="20" y="30" font-size="18" font-weight="bold">Desktop wireframes (width 1280 px, scaled)</text>
+
+  <!-- Frame 1: Home -->
+  <text x="20" y="62" font-weight="bold">1. Home  /ru/</text>
+  <rect x="20" y="72" width="660" height="890" fill="#f2f2f2" stroke="#333"/>
+  <!-- header -->
+  <rect x="20" y="72" width="660" height="44" fill="#f2f2f2" stroke="#999" stroke-dasharray="4 3"/>
+  <text x="36" y="99" font-weight="bold">Emil A.</text>
+  <text x="200" y="99">About</text><text x="260" y="99">Activities</text><text x="340" y="99">Projects</text><text x="410" y="99">Contact</text>
+  <rect x="510" y="85" width="34" height="20" rx="10" fill="#111"/><text x="518" y="99" fill="#fff" font-size="11">RU</text>
+  <text x="552" y="99" font-size="11">KK</text><text x="578" y="99" font-size="11">EN</text>
+  <circle cx="640" cy="95" r="10" fill="none" stroke="#333"/><text x="633" y="99" font-size="10">☾</text>
+  <text x="530" y="130" font-size="10" fill="#666">language switcher + theme toggle</text>
+  <!-- hero -->
+  <text x="36" y="160" font-size="12" font-weight="bold">Привет, я</text>
+  <text x="540" y="160" font-size="12" font-weight="bold">Алматы, Казахстан</text>
+  <text x="36" y="230" font-size="64" font-weight="bold" letter-spacing="-2">Akshabayev Emil</text>
+  <text x="36" y="252" font-size="10" fill="#666">H1: name, very large, Poppins 500</text>
+  <rect x="36" y="268" width="628" height="230" rx="16" fill="#fff" stroke="#999"/>
+  <rect x="60" y="290" width="580" height="186" rx="93" fill="#d9d9d9" stroke="#999"/>
+  <line x1="60" y1="290" x2="640" y2="476" stroke="#aaa"/><line x1="640" y1="290" x2="60" y2="476" stroke="#aaa"/>
+  <text x="298" y="388" fill="#555">photo (capsule frame)</text>
+  <!-- about -->
+  <rect x="300" y="526" width="80" height="22" rx="11" fill="#fff" stroke="#999"/><text x="314" y="541" font-size="11">ОБО МНЕ</text>
+  <rect x="110" y="562" width="460" height="10" fill="#bbb"/>
+  <rect x="140" y="580" width="400" height="10" fill="#bbb"/>
+  <text x="250" y="608" font-size="10" fill="#666">intro text, centered</text>
+  <!-- section cards -->
+  <text x="36" y="646" font-weight="bold">Section cards (links)</text>
+  <rect x="36" y="658" width="150" height="90" rx="12" fill="#fff" stroke="#999"/><text x="50" y="684" font-weight="bold">About</text><text x="50" y="704" font-size="11" fill="#666">education, subjects</text>
+  <rect x="196" y="658" width="150" height="90" rx="12" fill="#fff" stroke="#999"/><text x="210" y="684" font-weight="bold">Activities</text><text x="210" y="704" font-size="11" fill="#666">football, volunteering</text>
+  <rect x="356" y="658" width="150" height="90" rx="12" fill="#fff" stroke="#999"/><text x="370" y="684" font-weight="bold">Projects</text><text x="370" y="704" font-size="11" fill="#666">Fake, Volunteer</text>
+  <rect x="516" y="658" width="148" height="90" rx="12" fill="#111"/><text x="530" y="684" font-weight="bold" fill="#fff">Contact ↗</text>
+  <!-- footer -->
+  <line x1="36" y1="900" x2="664" y2="900" stroke="#999"/>
+  <text x="36" y="928" font-size="12">© 2026 Akshabayev Emil · Privacy</text>
+  <text x="520" y="928" font-size="12">GitHub · LinkedIn · Email</text>
+
+  <!-- Frame 2: Contact -->
+  <text x="720" y="62" font-weight="bold">2. Contact  /ru/contact.html</text>
+  <rect x="720" y="72" width="660" height="890" fill="#f2f2f2" stroke="#333"/>
+  <rect x="720" y="72" width="660" height="44" fill="#f2f2f2" stroke="#999" stroke-dasharray="4 3"/>
+  <text x="736" y="99" font-weight="bold">Emil A.</text>
+  <text x="900" y="99">About</text><text x="960" y="99">Activities</text><text x="1040" y="99">Projects</text><text x="1110" y="99" font-weight="bold" text-decoration="underline">Contact</text>
+  <rect x="1210" y="85" width="34" height="20" rx="10" fill="#111"/><text x="1218" y="99" fill="#fff" font-size="11">RU</text>
+  <text x="1252" y="99" font-size="11">KK</text><text x="1278" y="99" font-size="11">EN</text>
+  <circle cx="1340" cy="95" r="10" fill="none" stroke="#333"/><text x="1333" y="99" font-size="10">☾</text>
+  <rect x="736" y="140" width="80" height="22" rx="11" fill="#fff" stroke="#999"/><text x="748" y="155" font-size="11">КОНТАКТЫ</text>
+  <text x="736" y="210" font-size="40" font-weight="bold">Связаться</text>
+  <!-- links column -->
+  <rect x="736" y="236" width="250" height="180" rx="12" fill="#fff" stroke="#999"/>
+  <text x="752" y="266">✉  emilakshabayev10@gmail.com</text>
+  <text x="752" y="300">⌂  GitHub: warweider</text>
+  <text x="752" y="334">in  LinkedIn</text>
+  <text x="752" y="396" font-size="10" fill="#666">public links only, open in new tab</text>
+  <!-- form column -->
+  <rect x="1000" y="236" width="364" height="420" rx="12" fill="#fff" stroke="#999"/>
+  <text x="1016" y="266" font-size="12">Имя</text>
+  <rect x="1016" y="274" width="332" height="34" rx="8" fill="#fff" stroke="#777"/>
+  <text x="1016" y="332" font-size="12">Email</text>
+  <rect x="1016" y="340" width="332" height="34" rx="8" fill="#fff" stroke="#c0392b" stroke-width="2"/>
+  <text x="1016" y="392" font-size="11" fill="#c0392b">Введите корректный email, например name@example.com</text>
+  <text x="1016" y="420" font-size="12">Сообщение</text>
+  <rect x="1016" y="428" width="332" height="120" rx="8" fill="#fff" stroke="#777"/>
+  <rect x="1016" y="566" width="160" height="38" rx="19" fill="#111"/><text x="1036" y="590" fill="#fff">Открыть письмо</text>
+  <text x="1016" y="636" font-size="10" fill="#666">validates on client, then opens a mailto draft</text>
+  <text x="1000" y="684" font-size="10" fill="#c0392b">error state: red border + message in current language (AC-07)</text>
+  <line x1="736" y1="900" x2="1364" y2="900" stroke="#999"/>
+  <text x="736" y="928" font-size="12">© 2026 Akshabayev Emil · Privacy</text>
+  <text x="1220" y="928" font-size="12">GitHub · LinkedIn · Email</text>
+</svg>
