@@ -71,7 +71,6 @@
     window.location.href = url;
   });
 
-  fields = null;
   form.addEventListener('input', function (event) {
     if (event.target.getAttribute('aria-invalid') === 'true') {
       show(event.target, check(event.target.name, event.target.value.trim()));
