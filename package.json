@@ -5,6 +5,7 @@
   "description": "Personal website of Akshabayev Emil (kk, ru, en)",
   "type": "module",
   "scripts": {
-    "build": "node scripts/build.mjs"
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs"
   }
 }
