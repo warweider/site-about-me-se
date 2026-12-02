@@ -122,10 +122,10 @@ fail. This is stated in the privacy statement (AC-10).
 | Component | Used for | Source | License | Status |
 |-----------|----------|--------|---------|--------|
 | System fonts (system-ui) | All text | Visitor's operating system | Not distributed by the site | Used |
-| Tabler Icons (menu, close, moon, sun, arrow, mail) | UI icons, inline SVG | tabler.io/icons | MIT | Planned, Day 3 |
-| Tabler brand icons (GitHub, LinkedIn) | Contact links | tabler.io/icons | MIT; logos are trademarks of their owners, used only to link to the author's profiles | Planned, Day 3 |
+| Tabler Icons v3.19.0 (menu-2, x, moon, sun, arrow-up-right, mail) | UI icons, inlined by the build | tabler.io/icons, files in src/icons/ | MIT | Used (added 2026-12-02 with the author's approval) |
+| Tabler brand icons v3.19.0 (brand-github, brand-linkedin) | Contact links | tabler.io/icons, files in src/icons/ | MIT; logos are trademarks of their owners, used only to link to the author's profiles | Used |
 | Mermaid | Diagrams in docs only (rendered by GitHub) | mermaid.js.org | MIT | Used in docs, not on the site |
 
 No CSS framework, JS library, template or code from the style reference is
 used. The license text of each bundled asset will be stored next to it
-(`src/assets/icons/LICENSE`).
+(`src/icons/LICENSE`).
