@@ -8,11 +8,11 @@ Priorities use MoSCoW (Must, Should, Could, Won't). IDs link to
 | # | Item | Links | Priority | Status |
 |---|------|-------|----------|--------|
 | 1 | Requirements, user stories, acceptance criteria | T1 | Must | Done (draft) |
-| 2 | Content inventory, privacy classification, risk assessment | T2, NFR-04 | Must | To do |
-| 3 | Sitemap, desktop and mobile wireframes | T3 | Must | To do |
-| 4 | Diagrams (sequence, component) in Mermaid | T3 | Must | To do |
-| 5 | Save initial generation prompt and first output | T4 | Must | To do |
-| 6 | Page template, navigation, all sections in English | FR-01, FR-04..FR-09, FR-14 | Must | To do |
+| 2 | Content inventory, privacy classification, risk assessment | T2, NFR-04 | Must | Done (draft) |
+| 3 | Sitemap, desktop and mobile wireframes | T3 | Must | Done (draft) |
+| 4 | Diagrams (sequence, component) in Mermaid | T3 | Must | Done (draft) |
+| 5 | Save initial generation prompt and first output | T4 | Must | Prompt saved; output on Day 3 |
+| 6 | Page template, navigation, all 6 pages (Home, About, Activities, Projects, Contact, Privacy) | FR-01, FR-04..FR-09, FR-14 | Must | To do |
 | 7 | Build script: content/*.json to /kk/, /ru/, /en/ | FR-02, NFR-07 | Must | To do |
 | 8 | Language switcher keeping the current page | FR-03 | Must | To do |
 | 9 | Upload prototype to InfinityFree, check HTTPS | NFR-05 | Must | To do |
