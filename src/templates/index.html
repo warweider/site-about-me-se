@@ -1,0 +1,20 @@
+    <section class="hero">
+      <div class="hero-meta">
+        <span>{{t.home.hello}}</span>
+        <span>{{t.home.city}}</span>
+      </div>
+      <h1 class="hero-name">{{name}}</h1>
+      <div class="photo-card">
+        <div class="photo-capsule" aria-hidden="true"></div>
+      </div>
+    </section>
+    <section class="intro" aria-labelledby="intro-label">
+      <p class="pill" id="intro-label">{{t.home.aboutLabel}}</p>
+      <p class="intro-text">{{t.home.intro}}</p>
+    </section>
+    <section aria-label="{{t.home.sectionsLabel}}">
+      <ul class="card-grid">
+{{#each t.home.cards}}        <li><a class="card card-link" href="{{.href}}"><span class="card-title">{{.title}}</span><span class="card-text">{{.text}}</span></a></li>
+{{/each}}        <li><a class="card card-link card-dark" href="contact.html"><span class="card-title">{{t.home.contactCard}} &#8599;</span></a></li>
+      </ul>
+    </section>

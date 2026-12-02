@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{shared.name.en}} · {{shared.name.ru}}</title>
+  <meta name="description" content="{{entryDescription}}">
+{{#each alternates}}  <link rel="alternate" hreflang="{{.code}}" href="{{.href}}">
+{{/each}}  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+  <script src="js/lang.js" data-entry></script>
+</head>
+<body class="entry">
+  <main id="main" class="entry-main">
+    <h1 class="hero-name">{{shared.name.en}}</h1>
+    <ul class="entry-langs">
+{{#each languages}}      <li lang="{{.code}}"><span class="muted">{{.choose}}</span><a class="button" href="{{.href}}" hreflang="{{.code}}" data-lang-link="{{.code}}">{{.name}}</a></li>
+{{/each}}    </ul>
+  </main>
+</body>
+</html>

@@ -1,0 +1,148 @@
+{
+  "_review": "English text drafted by AI from docs/content-source.md. To be reviewed by the author.",
+  "langName": "English",
+  "nav": {
+    "skip": "Skip to content",
+    "home": "Home",
+    "about": "About",
+    "activities": "Activities",
+    "projects": "Projects",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "menu": "Menu",
+    "mainLabel": "Main navigation",
+    "langLabel": "Language",
+    "themeToggle": "Switch light or dark theme"
+  },
+  "pages": {
+    "index": {
+      "title": "Akshabayev Emil — personal website",
+      "description": "Personal website of Akshabayev Emil, 3rd-year Information Systems student at KBTU."
+    },
+    "about": {
+      "title": "About — Akshabayev Emil",
+      "description": "Education, completed subjects and future plans of Akshabayev Emil."
+    },
+    "activities": {
+      "title": "Activities — Akshabayev Emil",
+      "description": "Football, volunteering and school events."
+    },
+    "projects": {
+      "title": "Projects — Akshabayev Emil",
+      "description": "Study projects: the Fake online store and a volunteer platform."
+    },
+    "contact": {
+      "title": "Contact — Akshabayev Emil",
+      "description": "How to contact Akshabayev Emil: email, GitHub and LinkedIn."
+    },
+    "privacy": {
+      "title": "Privacy — Akshabayev Emil",
+      "description": "What data this website collects and stores."
+    }
+  },
+  "home": {
+    "hello": "Hi, I'm",
+    "city": "Almaty, Kazakhstan",
+    "aboutLabel": "About me",
+    "intro": "3rd-year student at KBTU, Information Systems. I build the frontend of study projects, play football and volunteer.",
+    "sectionsLabel": "Sections",
+    "cards": [
+      { "href": "about.html", "title": "About", "text": "Education, subjects and plans" },
+      { "href": "activities.html", "title": "Activities", "text": "Football and volunteering" },
+      { "href": "projects.html", "title": "Projects", "text": "Fake, Volunteer platform" }
+    ],
+    "contactCard": "Contact"
+  },
+  "about": {
+    "label": "About",
+    "heading": "Education",
+    "university": "Kazakh-British Technical University (KBTU)",
+    "major": "Information Systems, 3rd year",
+    "schoolLabel": "School",
+    "school": "Lyceum No. 134, Almaty",
+    "subjectsHeading": "Completed subjects",
+    "subjects": [
+      { "name": "Principles of Programming 1", "text": "Learned the basics of C++." },
+      { "name": "Calculus 1", "text": "Deepened my knowledge of algebra and geometry." },
+      { "name": "Linear Algebra", "text": "Learned to work with data, tables and matrices." },
+      { "name": "Web Development", "text": "Basics of building websites." },
+      { "name": "Databases", "text": "Learned to work with SQL and databases." }
+    ],
+    "plansHeading": "Future plans",
+    "plans": "I plan to do a master's degree abroad."
+  },
+  "activities": {
+    "label": "Activities",
+    "heading": "Hobbies and activities",
+    "items": [
+      { "title": "Football", "text": "I play football and have taken part in national-level tournaments." },
+      { "title": "Volunteering", "text": "I volunteered at the Almaty Marathon twice." },
+      { "title": "School events", "text": "I helped run school events in Russian and Kazakh." }
+    ]
+  },
+  "projects": {
+    "label": "Projects",
+    "heading": "Projects",
+    "roleLabel": "My role",
+    "stackLabel": "Stack",
+    "linkText": "Open on GitHub",
+    "newTab": "(opens in a new tab)",
+    "items": [
+      {
+        "id": "fake",
+        "name": "Fake",
+        "text": "A team study project: an online clothing store. Its key feature is AI recommendations based on what the user viewed before.",
+        "role": "Frontend: the main menu and the overall design of the site.",
+        "stack": "Angular, Django REST Framework"
+      },
+      {
+        "id": "volunteer",
+        "name": "Volunteer platform",
+        "text": "A team study project: a website for volunteer work.",
+        "role": "Testing, analytics and integration. I built most of the frontend: the home page, the event catalogue with filters, event pages, profiles, search, public statistics, calendar and map views, the theme system, translations into English, Russian and Kazakh, and automated tests.",
+        "stack": "Flask, JavaScript, HTML, CSS"
+      }
+    ]
+  },
+  "contact": {
+    "label": "Contact",
+    "heading": "Get in touch",
+    "linksHeading": "Links",
+    "emailLabel": "Email",
+    "formHeading": "Write a message",
+    "formNote": "The form does not send anything to a server. It opens a draft in your email app.",
+    "noscript": "The form needs JavaScript. You can write to the email address above directly.",
+    "nameLabel": "Your name",
+    "emailFieldLabel": "Your email",
+    "messageLabel": "Message",
+    "submit": "Open email draft",
+    "subject": "Message from the website",
+    "errors": {
+      "nameRequired": "Enter your name.",
+      "nameLength": "The name must be 2 to 80 characters long.",
+      "emailRequired": "Enter your email.",
+      "emailInvalid": "Enter a valid email, for example name@example.com.",
+      "messageRequired": "Enter a message.",
+      "messageLength": "The message must be 10 to 2000 characters long."
+    },
+    "success": "Your email app should open with a draft. If it does not, write to the address above."
+  },
+  "privacy": {
+    "label": "Privacy",
+    "heading": "Privacy statement",
+    "paragraphs": [
+      "This website does not use a database, accounts, cookies, analytics or trackers.",
+      "The contact form does not send your data to a server. It only opens a draft in your own email app.",
+      "Your browser remembers the language and theme you chose (localStorage). This is not personal data and it never leaves your device. You can clear it in your browser settings.",
+      "The website does not publish my phone number, home address, grades or documents."
+    ]
+  },
+  "footer": {
+    "rights": "Akshabayev Emil",
+    "privacy": "Privacy",
+    "source": "Source code"
+  },
+  "entry": {
+    "choose": "Choose a language"
+  }
+}

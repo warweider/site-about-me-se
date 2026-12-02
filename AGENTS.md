@@ -30,4 +30,7 @@ English (en). Plain HTML, CSS and JavaScript. Hosted on InfinityFree.
 
 ## Commands
 
-TBD (filled in on Day 3 when the build script exists).
+- `npm run build`: builds the site from content/*.json and src/ into dist/
+  (Node 18+, no npm install needed).
+- Open `dist/index.html` in a browser to check the result.
+- Upload the contents of `dist/` to the `htdocs` folder on InfinityFree.

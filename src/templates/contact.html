@@ -1,0 +1,45 @@
+    <p class="pill">{{t.contact.label}}</p>
+    <h1 class="page-title">{{t.contact.heading}}</h1>
+    <div class="contact-grid">
+      <section class="card">
+        <h2>{{t.contact.linksHeading}}</h2>
+        <ul class="link-list">
+          <li>{{t.contact.emailLabel}}: <a href="mailto:{{shared.email}}">{{shared.email}}</a></li>
+          <li>GitHub: <a href="{{shared.github}}" target="_blank" rel="noopener noreferrer">{{shared.githubUser}}</a></li>
+          <li><a href="{{shared.linkedin}}" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
+      </section>
+      <section class="card">
+        <h2>{{t.contact.formHeading}}</h2>
+        <p class="muted">{{t.contact.formNote}}</p>
+        <noscript><p>{{t.contact.noscript}}</p></noscript>
+        <form class="contact-form" novalidate
+          data-to="{{shared.email}}"
+          data-subject="{{t.contact.subject}}"
+          data-err-name-required="{{t.contact.errors.nameRequired}}"
+          data-err-name-length="{{t.contact.errors.nameLength}}"
+          data-err-email-required="{{t.contact.errors.emailRequired}}"
+          data-err-email-invalid="{{t.contact.errors.emailInvalid}}"
+          data-err-message-required="{{t.contact.errors.messageRequired}}"
+          data-err-message-length="{{t.contact.errors.messageLength}}"
+          data-success="{{t.contact.success}}">
+          <div class="field">
+            <label for="name">{{t.contact.nameLabel}}</label>
+            <input id="name" name="name" type="text" autocomplete="name" maxlength="80" aria-describedby="name-error">
+            <p class="field-error" id="name-error"></p>
+          </div>
+          <div class="field">
+            <label for="email">{{t.contact.emailFieldLabel}}</label>
+            <input id="email" name="email" type="email" autocomplete="email" maxlength="254" aria-describedby="email-error">
+            <p class="field-error" id="email-error"></p>
+          </div>
+          <div class="field">
+            <label for="message">{{t.contact.messageLabel}}</label>
+            <textarea id="message" name="message" rows="6" maxlength="2000" aria-describedby="message-error"></textarea>
+            <p class="field-error" id="message-error"></p>
+          </div>
+          <button class="button" type="submit">{{t.contact.submit}}</button>
+          <p class="form-status" role="status"></p>
+        </form>
+      </section>
+    </div>

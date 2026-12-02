@@ -1,0 +1,17 @@
+    <p class="pill">{{t.about.label}}</p>
+    <h1 class="page-title">{{t.about.heading}}</h1>
+    <section class="card">
+      <h2>{{t.about.university}}</h2>
+      <p>{{t.about.major}}</p>
+      <p><strong>{{t.about.schoolLabel}}:</strong> {{t.about.school}}</p>
+    </section>
+    <section>
+      <h2 class="section-title">{{t.about.subjectsHeading}}</h2>
+      <ul class="card-grid">
+{{#each t.about.subjects}}        <li class="card"><h3>{{.name}}</h3><p>{{.text}}</p></li>
+{{/each}}      </ul>
+    </section>
+    <section class="card">
+      <h2>{{t.about.plansHeading}}</h2>
+      <p>{{t.about.plans}}</p>
+    </section>

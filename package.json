@@ -1,0 +1,10 @@
+{
+  "name": "site-about-me-se",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Personal website of Akshabayev Emil (kk, ru, en)",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  }
+}

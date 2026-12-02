@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{page.title}}</title>
+  <meta name="description" content="{{page.description}}">
+{{#each alternates}}  <link rel="alternate" hreflang="{{.code}}" href="{{.href}}">
+{{/each}}  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/theme.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">{{t.nav.skip}}</a>
+  <header class="site-header">
+    <a class="logo" href="index.html">{{shared.shortName}}</a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">{{t.nav.menu}}</button>
+    <div class="header-panel" id="site-nav">
+      <nav aria-label="{{t.nav.mainLabel}}">
+        <ul class="nav-list">
+{{#each navItems}}          <li><a href="{{.href}}"{{{.current}}}>{{.label}}</a></li>
+{{/each}}        </ul>
+      </nav>
+      <ul class="lang-switch" aria-label="{{t.nav.langLabel}}">
+{{#each languages}}        <li><a href="{{.href}}" hreflang="{{.code}}" lang="{{.code}}" data-lang-link="{{.code}}"{{{.current}}}>{{.short}}</a></li>
+{{/each}}      </ul>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="{{t.nav.themeToggle}}" title="{{t.nav.themeToggle}}">
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+  <main id="main">
+{{{content}}}
+  </main>
+  <footer class="site-footer">
+    <p>&copy; {{shared.year}} {{t.footer.rights}} · <a href="privacy.html">{{t.footer.privacy}}</a></p>
+    <p class="footer-links">
+      <a href="mailto:{{shared.email}}">Email</a>
+      <a href="{{shared.github}}" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="{{shared.linkedin}}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </p>
+  </footer>
+  <script src="../js/menu.js"></script>
+  <script src="../js/lang.js"></script>
+{{{scripts}}}
+</body>
+</html>

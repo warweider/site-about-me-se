@@ -1,0 +1,5 @@
+    <p class="pill">{{t.activities.label}}</p>
+    <h1 class="page-title">{{t.activities.heading}}</h1>
+    <ul class="card-grid">
+{{#each t.activities.items}}      <li class="card"><h2>{{.title}}</h2><p>{{.text}}</p></li>
+{{/each}}    </ul>

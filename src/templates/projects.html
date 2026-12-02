@@ -1,0 +1,11 @@
+    <p class="pill">{{t.projects.label}}</p>
+    <h1 class="page-title">{{t.projects.heading}}</h1>
+    <ul class="project-list">
+{{#each projectItems}}      <li class="card project">
+        <h2>{{.name}}</h2>
+        <p>{{.text}}</p>
+        <p><strong>{{t.projects.roleLabel}}:</strong> {{.role}}</p>
+        <p><strong>{{t.projects.stackLabel}}:</strong> {{.stack}}</p>
+        <p><a href="{{.url}}" target="_blank" rel="noopener noreferrer">{{t.projects.linkText}} <span class="visually-hidden">{{t.projects.newTab}}</span></a></p>
+      </li>
+{{/each}}    </ul>
