@@ -32,6 +32,8 @@ English (en). Plain HTML, CSS and JavaScript. Hosted on InfinityFree.
 
 - `npm run build`: builds the site from content/*.json and src/ into dist/
   (Node 18+, no npm install needed).
+- `npm run check`: automated checks of dist/ (lang, metadata, one h1,
+  language switcher, broken local links, rel on external links).
 - `npm run serve`: local preview of dist/ at http://localhost:8080/
   (development only; opening the files directly does not load CSS in every
   preview tool).
