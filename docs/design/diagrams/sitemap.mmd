@@ -1,0 +1,21 @@
+flowchart TD
+    root["/ (index.html)<br>language choice"]
+    root --> kk["/kk/"]
+    root --> ru["/ru/"]
+    root --> en["/en/"]
+
+    subgraph lang["Same 6 pages in each language (example: /ru/)"]
+        home["index.html<br>Home: name, photo, intro"]
+        about["about.html<br>Education, subjects, future plans"]
+        act["activities.html<br>Hobbies, achievements, extracurricular"]
+        proj["projects.html<br>Fake, Volunteer platform"]
+        contact["contact.html<br>Email, GitHub, LinkedIn, form"]
+        privacy["privacy.html<br>Privacy statement"]
+    end
+
+    ru --> home
+    home --> about
+    home --> act
+    home --> proj
+    home --> contact
+    contact --> privacy
