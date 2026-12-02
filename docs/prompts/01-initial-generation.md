@@ -65,5 +65,16 @@ you were unsure about.
 
 ## First usable output
 
-To be added on Day 3: the commit id of the unchanged first output and a
-short note on what was usable and what had to be fixed.
+- Generated on 2026-12-02 in the same Claude Code session, right after the
+  author wrote "давай переходить к T4". The prompt above was followed as the
+  task. Commit with the unchanged output: `52fe193`.
+- Usable: the build produced all 19 pages on the first run; navigation,
+  language switcher, theme toggle, mobile menu and form validation worked
+  in the browser; no horizontal scroll at 320, 360 and 1280 px.
+- Fixed in later commits:
+  - `ca4cef6` form.js created a global variable `fields` (found in the
+    browser console).
+  - `1f96bae` the Poppins font from the Day 2 design has no Cyrillic, so
+    the design switched to system fonts.
+  - `b44e254` added a local preview server, because opening the files
+    directly did not load CSS in the preview tool.

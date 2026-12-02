@@ -85,8 +85,14 @@ fail. This is stated in the privacy statement (AC-10).
 - Cons: the visitor needs an email app or webmail set as default; no
   confirmation that the message was sent. Mitigation: the email address and
   LinkedIn are also shown as plain links.
-- Why: fewer risks for privacy and security (NFR-04, NFR-05). The mail limit
-  of InfinityFree is checked on Day 3.
+- Why: fewer risks for privacy and security (NFR-04, NFR-05).
+- Checked on 2026-12-02: InfinityFree forum staff say PHP `mail()` is not
+  supported or heavily filtered on free hosting, and suggest PHPMailer with
+  an external SMTP account (for example a Gmail app password). That would
+  put an email password on the server, which we avoid. Sources:
+  https://forum.infinityfree.com/t/is-mailing-function-blocked-on-free-version/118354 ,
+  https://forum.infinityfree.com/t/how-is-the-correct-way-to-use-php-mail-on-this-hosting-platform/36674 .
+  These are forum posts, not official documentation.
 
 ### DD-03. System fonts instead of a web font (changed on 2026-12-02)
 
