@@ -191,17 +191,45 @@ ul {
   justify-content: center;
 }
 
-/* Simple moon / sun drawn with CSS; replaced by Tabler SVG icons later. */
-.theme-icon {
-  width: 1rem;
-  height: 1rem;
-  border-radius: 50%;
-  box-shadow: inset -0.3rem -0.1rem 0 0 var(--text);
+/* Icons (Tabler, inlined by the build script). */
+.icon {
+  width: 1.15em;
+  height: 1.15em;
+  vertical-align: -0.2em;
+  flex-shrink: 0;
 }
 
-:root[data-theme="dark"] .theme-icon {
-  box-shadow: none;
-  background: var(--text);
+/* The menu button shows a cross while the menu is open. */
+.icon-close,
+.menu-button[aria-expanded="true"] .icon-open {
+  display: none;
+}
+
+.menu-button[aria-expanded="true"] .icon-close {
+  display: inline;
+}
+
+/* The toggle shows a moon in the light theme and a sun in the dark one. */
+.icon-sun {
+  display: none;
+}
+
+:root[data-theme="dark"] .icon-sun {
+  display: inline;
+}
+
+:root[data-theme="dark"] .icon-moon {
+  display: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .icon-sun {
+    display: inline;
+  }
+
+  :root:not([data-theme="light"]) .icon-moon {
+    display: none;
+  }
 }
 
 .menu-button {

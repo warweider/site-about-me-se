@@ -26,6 +26,21 @@ function readTemplate(name) {
   return fs.readFileSync(path.join(root, 'src/templates', name + '.html'), 'utf8');
 }
 
+// Icons are SVG files in src/icons, inlined into the pages so no extra
+// request is needed. They are decorative, so screen readers skip them.
+function readIcons() {
+  const dir = path.join(root, 'src/icons');
+  const icons = {};
+  for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.svg'))) {
+    const key = file.replace('.svg', '').replace(/-(\w)/g, (m, c) => c.toUpperCase());
+    icons[key] = fs.readFileSync(path.join(dir, file), 'utf8')
+      .replace(/\s+/g, ' ')
+      .replace(/class="[^"]*"/, 'class="icon" aria-hidden="true" focusable="false"')
+      .trim();
+  }
+  return icons;
+}
+
 function escapeHtml(value) {
   return String(value)
     .replace(/&/g, '&amp;')
@@ -101,6 +116,7 @@ function build() {
   fs.mkdirSync(dist, { recursive: true });
 
   const layout = readTemplate('layout');
+  const icons = readIcons();
   let count = 0;
 
   for (const lang of LANGS) {
@@ -113,6 +129,7 @@ function build() {
         lang,
         t,
         shared,
+        icons,
         name: shared.name[lang],
         page: t.pages[page],
         navItems: NAV.map((p) => ({
