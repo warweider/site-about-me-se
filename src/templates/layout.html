@@ -21,7 +21,7 @@
 {{/each}}        </ul>
       </nav>
       <ul class="lang-switch" aria-label="{{t.nav.langLabel}}">
-{{#each languages}}        <li><a href="{{.href}}" hreflang="{{.code}}" lang="{{.code}}" data-lang-link="{{.code}}"{{{.current}}}>{{.short}}</a></li>
+{{#each languages}}        <li><a href="{{.href}}" hreflang="{{.code}}" lang="{{.code}}" data-lang-link="{{.code}}"{{{.current}}}>{{.short}}<span class="visually-hidden"> — {{.name}}</span></a></li>
 {{/each}}      </ul>
       <button class="theme-toggle" type="button" data-theme-toggle aria-label="{{t.nav.themeToggle}}" title="{{t.nav.themeToggle}}">
         <span class="icon-moon">{{{icons.moon}}}</span><span class="icon-sun">{{{icons.sun}}}</span>
@@ -34,7 +34,7 @@
   <footer class="site-footer">
     <p>&copy; {{shared.year}} {{t.footer.rights}} · <a href="privacy.html">{{t.footer.privacy}}</a></p>
     <p class="footer-links">
-      <a href="mailto:{{shared.email}}">{{{icons.mail}}} Email</a>
+      <a href="mailto:{{shared.email}}">{{{icons.mail}}} {{t.contact.emailLabel}}</a>
       <a href="{{shared.github}}" target="_blank" rel="noopener noreferrer">{{{icons.brandGithub}}} GitHub</a>
       <a href="{{shared.linkedin}}" target="_blank" rel="noopener noreferrer">{{{icons.brandLinkedin}}} LinkedIn</a>
     </p>

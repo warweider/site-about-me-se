@@ -140,10 +140,16 @@ function build() {
         languages: LANGS.map((l) => ({
           code: l,
           short: SHORT[l],
+          name: texts[l].langName,
           href: `../${l}/${pageFile(page)}`,
           current: l === lang ? ' aria-current="true"' : '',
         })),
-        alternates: LANGS.filter((l) => l !== lang).map((l) => ({ code: l, href: `../${l}/${pageFile(page)}` })),
+        // hreflang links: every language version including this one, plus
+        // x-default pointing to the language entry page.
+        alternates: [
+          ...LANGS.map((l) => ({ code: l, href: `../${l}/${pageFile(page)}` })),
+          { code: 'x-default', href: '../index.html' },
+        ],
         projectItems: t.projects.items.map((item) => ({ ...item, url: lookup(shared.projects, item.id, where) })),
         scripts: page === 'contact' ? '  <script src="../js/form.js"></script>' : '',
       };
@@ -157,7 +163,10 @@ function build() {
   const entry = render(readTemplate('entry'), {
     shared,
     entryDescription: LANGS.map((l) => texts[l].pages.index.description).join(' / '),
-    alternates: LANGS.map((l) => ({ code: l, href: `${l}/index.html` })),
+    alternates: [
+      ...LANGS.map((l) => ({ code: l, href: `${l}/index.html` })),
+      { code: 'x-default', href: 'index.html' },
+    ],
     languages: LANGS.map((l) => ({
       code: l,
       name: texts[l].langName,
