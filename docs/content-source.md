@@ -33,7 +33,7 @@ Official Kazakh names (author, 2026-12-03): Бағдарламалау прин�
 |---------|-------------------------|
 | Principles of Programming 1 | Learned the basics of C++ |
 | Calculus 1 | Deepened knowledge of algebra and geometry |
-| Linear Algebra | Working with data, tables and matrices |
+| Linear Algebra for Engineers | Working with data, tables and matrices |
 | Web Development | Basics of building websites |
 | Databases | Working with SQL and databases |
 

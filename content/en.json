@@ -65,7 +65,7 @@
     "subjects": [
       { "name": "Principles of Programming 1", "text": "Learned the basics of C++." },
       { "name": "Calculus 1", "text": "Deepened my knowledge of algebra and geometry." },
-      { "name": "Linear Algebra", "text": "Learned to work with data, tables and matrices." },
+      { "name": "Linear Algebra for Engineers", "text": "Learned to work with data, tables and matrices." },
       { "name": "Web Development", "text": "Basics of building websites." },
       { "name": "Databases", "text": "Learned to work with SQL and databases." }
     ],
