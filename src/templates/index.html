@@ -8,10 +8,10 @@
         <div class="photo-capsule" aria-hidden="true"></div>
       </div>
     </section>
-    <section class="intro" aria-labelledby="intro-label">
-      <p class="pill" id="intro-label">{{t.home.aboutLabel}}</p>
+    <div class="intro">
+      <p class="pill">{{t.home.aboutLabel}}</p>
       <p class="intro-text">{{t.home.intro}}</p>
-    </section>
+    </div>
     <section aria-label="{{t.home.sectionsLabel}}">
       <ul class="card-grid">
 {{#each t.home.cards}}        <li><a class="card card-link" href="{{.href}}"><span class="card-title">{{.title}}</span><span class="card-text">{{.text}}</span></a></li>
