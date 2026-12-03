@@ -135,3 +135,12 @@ test('T-15 activities show football, volunteering and school events in every lan
     for (const item of texts[lang].activities.items) assert.ok(html.includes(item.title), `${lang}: ${item.title}`);
   }
 });
+
+test('T-25 every page has a Content-Security-Policy that allows only own scripts and styles (NFR-05)', () => {
+  for (const { lang, page, html } of [...allPages(), { lang: '', page: 'entry', html: readPage('index.html') }]) {
+    const csp = (html.match(/<meta http-equiv="Content-Security-Policy" content="([^"]+)">/) || [])[1] || '';
+    assert.match(csp, /default-src 'self'/, `${lang}/${page}`);
+    assert.match(csp, /object-src 'none'/, `${lang}/${page}`);
+    assert.ok(!csp.includes('unsafe-inline') && !csp.includes('unsafe-eval'), `${lang}/${page}`);
+  }
+});
