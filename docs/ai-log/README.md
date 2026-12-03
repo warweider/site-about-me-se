@@ -10,3 +10,4 @@ Tool: Claude Code (desktop app). Model: Claude Opus 5.5.
 | 4 | 2026-12-02 | Design (T3) | [04-design-t3.md](04-design-t3.md) |
 | 5 | 2026-12-02 | Implementation and debugging (T4) | [05-implementation-t4.md](05-implementation-t4.md) |
 | 6 | 2026-12-02 | Localization (T5) | [06-localization-t5.md](06-localization-t5.md) |
+| 7 | 2026-12-03 | Testing (T6) | [07-testing-t6.md](07-testing-t6.md) |
