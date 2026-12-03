@@ -43,6 +43,7 @@
   "home": {
     "hello": "Hi, I'm",
     "city": "Almaty, Kazakhstan",
+    "photoAlt": "Photo of Akshabayev Emil",
     "aboutLabel": "About me",
     "intro": "3rd-year student at KBTU, Information Systems. I build the frontend of study projects, play football and volunteer.",
     "sectionsLabel": "Sections",
@@ -91,7 +92,7 @@
       {
         "id": "fake",
         "name": "Fake",
-        "text": "A team study project: an online clothing store. Its key feature is AI recommendations based on what the user viewed before.",
+        "text": "A team study project: an e-commerce platform, an online store of fake clothing. Its key feature is AI recommendations based on what the user viewed before.",
         "role": "Frontend: the main menu and the overall design of the site.",
         "stack": "Angular, Django REST Framework"
       },

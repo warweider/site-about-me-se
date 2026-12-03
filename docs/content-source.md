@@ -25,6 +25,10 @@ Items marked "TO CONFIRM" are not published until the author answers.
 
 ## Completed subjects (author's own summary)
 
+Official Kazakh names (author, 2026-12-03): Бағдарламалау принциптері I,
+Есептеу 1, Сызықты алгебра инженерлер үшін, Web бағдарламалау,
+Деректер базасы.
+
 | Subject | What the author learned |
 |---------|-------------------------|
 | Principles of Programming 1 | Learned the basics of C++ |
@@ -47,7 +51,8 @@ Items marked "TO CONFIRM" are not published until the author answers.
 ### Fake (team study project)
 
 - Link: https://github.com/gatiyatullin-ibragim/Fake (public repo, checked)
-- What it is: online store of "fake" (concept) clothing; key feature is AI
+- What it is (author, 2026-12-03): an e-commerce platform, a study project
+  in the form of an online store of fake clothing; key feature is AI
   recommendations based on what the user viewed before.
 - Author's role: frontend part, the main menu and the overall site design.
 - Stack (from the repo): Angular (frontend), Django + Django REST Framework
@@ -74,8 +79,12 @@ Items marked "TO CONFIRM" are not published until the author answers.
 - GitHub: https://github.com/warweider
 - LinkedIn: https://www.linkedin.com/in/emil-akshabayev-030a003a7/
 
+## Photo
+
+- Selfie taken by the author himself (2026-12-03). The site does not
+  name the photographer. Cropped to the author; location metadata removed.
+
 ## Pending
 
-- Photo and its owner: author will send later.
 - Visual design choice: author will send later.
 - Translations: the author checks kk/ru/en personally (fluent in Kazakh).
