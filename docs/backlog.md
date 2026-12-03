@@ -26,7 +26,7 @@ Priorities use MoSCoW (Must, Should, Could, Won't). IDs link to
 | 12 | Privacy statement in 3 languages | FR-12 | Must | To do |
 | 13 | Responsive layout and accessibility pass | NFR-01, NFR-03 | Must | To do |
 | 14 | Light/dark theme | FR-13 | Could | To do |
-| 15 | At least 12 tests, traceability table, manual test with another person | T6 | Must | To do |
+| 15 | At least 12 tests, traceability table, manual test with another person | T6 | Must | In progress: 25 tests, report, security review done; manual test with another person to do |
 | 16 | Agentic code review and fixes | T7 | Must | To do |
 | 17 | Final deploy, tag v1.0, reflection, submission files | T8 | Must | To do |
 
