@@ -111,9 +111,11 @@ test('T-12 no external scripts, no inline event handlers, no trackers (NFR-05, s
 test('T-13 home page with its CSS, JS and photo weighs under 1 MB (NFR-06)', () => {
   let bytes = 0;
   for (const lang of LANGS) bytes = Math.max(bytes, fs.statSync(path.join(dist, lang, 'index.html')).size);
-  for (const dir of ['css', 'js', 'assets']) {
+  for (const dir of ['css', 'js']) {
     for (const f of fs.readdirSync(path.join(dist, dir))) bytes += fs.statSync(path.join(dist, dir, f)).size;
   }
+  // The browser loads one photo size from srcset; count the largest.
+  bytes += fs.statSync(path.join(dist, 'assets/photo-1200.jpg')).size;
   assert.ok(bytes < 1024 * 1024, `${bytes} bytes`);
 });
 
@@ -148,9 +150,10 @@ test('T-25 every page has a Content-Security-Policy that allows only own scripts
 test('T-26 home page photo is local, has alt text in every language and keeps its size (NFR-03, NFR-06)', () => {
   for (const lang of LANGS) {
     const img = (readPage(`${lang}/index.html`).match(/<img [^>]*>/) || [''])[0];
-    assert.ok(img.includes('src="../assets/photo.jpg"'), lang);
+    assert.ok(img.includes('src="../assets/photo-1200.jpg"') && img.includes('photo-800.jpg 800w'), lang);
     assert.ok(img.includes(`alt="${texts[lang].home.photoAlt}"`) && texts[lang].home.photoAlt.trim(), `${lang}: alt`);
     assert.match(img, /width="\d+" height="\d+"/, `${lang}: size set to avoid layout shift`);
   }
-  assert.ok(fs.statSync(path.join(dist, 'assets/photo.jpg')).size < 300 * 1024);
+  assert.ok(fs.statSync(path.join(dist, 'assets/photo-800.jpg')).size < 200 * 1024, 'phone size');
+  assert.ok(fs.statSync(path.join(dist, 'assets/photo-1200.jpg')).size < 400 * 1024, 'desktop size');
 });
