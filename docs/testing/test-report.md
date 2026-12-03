@@ -8,12 +8,12 @@ Version 0.1, 2026-12-03. Requirements: [../requirements.md](../requirements.md).
 npm test
 ```
 
-This builds the site, runs the 25 automated tests in `tests/` with the
+This builds the site, runs the 26 automated tests in `tests/` with the
 built-in Node test runner (`node:test`, Node 18+, no npm packages) and then
 runs the 540 page checks of `scripts/check.mjs`.
 
-Result on 2026-12-03 (commit `9efb04a`): **25 tests passed, 0 failed;
-540 checks passed, 0 failed.**
+Result on 2026-12-03 after the photo was added: **26 tests passed,
+0 failed; 543 checks passed, 0 failed.**
 
 ## 2. Automated tests
 
@@ -31,7 +31,7 @@ Result on 2026-12-03 (commit `9efb04a`): **25 tests passed, 0 failed;
 | T-10 | pages.test.mjs | Privacy statement in every language, mentions localStorage, linked in footer | AC-10, FR-12 |
 | T-11 | pages.test.mjs | No phone number, IIN or street address in page text | NFR-04 |
 | T-12 | pages.test.mjs | No external scripts, inline event handlers or trackers | NFR-05 |
-| T-13 | pages.test.mjs | Home page with CSS and JS under 1 MB | NFR-06 |
+| T-13 | pages.test.mjs | Home page with CSS, JS and the largest photo under 1 MB | NFR-06 |
 | T-14 | pages.test.mjs | Menu on every page links to all sections; menu button present | FR-14, NFR-02 |
 | T-15 | pages.test.mjs | Activities: football, volunteering, school events | FR-06 |
 | T-16 | scripts.test.mjs | Empty email: error in the current language (kk, ru, en), focus, nothing sent | AC-07, FR-10 |
@@ -44,6 +44,7 @@ Result on 2026-12-03 (commit `9efb04a`): **25 tests passed, 0 failed;
 | T-23 | scripts.test.mjs | Unknown saved language ignored | FR-03, NFR-05 |
 | T-24 | scripts.test.mjs | Menu opens and closes; Esc closes and returns focus | FR-14, AC-09 |
 | T-25 | pages.test.mjs | Every page has a Content-Security-Policy without unsafe-inline | NFR-05 |
+| T-26 | pages.test.mjs | Home photo: local file, alt text in kk, ru, en, width and height set, phone and desktop sizes | NFR-03, NFR-06 |
 
 The scripts in `src/js` are run in a Node `vm` sandbox with a small fake DOM
 (`tests/helpers/fake-dom.mjs`). The form tests read the error messages from
@@ -121,10 +122,10 @@ with another person**.
 | FR-14 Menu | T-14, T-24, A-02, M-10 |
 | NFR-01 Responsive 320-1920 px | A-01, M-10 |
 | NFR-02 Max 2 clicks | T-14, C7 |
-| NFR-03 Accessibility | T-04, W3C, contrast script, A-02, M-11, M-12 |
+| NFR-03 Accessibility | T-04, T-26, W3C, contrast script, A-02, M-11, M-12 |
 | NFR-04 Privacy | T-11, security review S-06 |
 | NFR-05 Security | T-03, T-12, T-19, T-23, T-25, C9, security review |
-| NFR-06 Performance | T-13, M-12 |
+| NFR-06 Performance | T-13, T-26, M-12 |
 | NFR-07 Texts separate from templates | T-02 |
 | NFR-08 Browsers | Live check (Chromium), M-13 (other browser or phone) |
 | NFR-09 Localization metadata | T-04, C1-C3, C10, W3C |

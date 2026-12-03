@@ -29,7 +29,7 @@ The repository is public, so "Private" data must not be in the repo either.
 | Public email emilakshabayev10@gmail.com | Public | Chosen by the author as the contact channel |
 | GitHub and LinkedIn profiles | Public | Chosen by the author |
 | Commit email emilakshabaev22@gmail.com | Private (visible in git history) | Not shown on the site; the author accepted that it is visible in commit metadata |
-| Photo of the author | Public (when received) | Only with the author alone, with the photographer's permission |
+| Photo of the author | Public | Selfie by the author. The author chose the full horizontal photo (2026-12-03); distant tourists in the background are not in focus or named. No location metadata in the file |
 | Student ID, IIN, passport data | Omitted | Forbidden; not needed |
 | Phone number, messengers | Omitted | Forbidden; contact goes through email and LinkedIn |
 | Home address, exact location | Omitted | Forbidden; safety |

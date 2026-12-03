@@ -14,7 +14,9 @@ reused, so the site stays original (assignment rule).
 
 - Light gray page (#F2F2F2), near-black text, white cards.
 - Very large bold name as the main visual element.
-- Photo in a rounded "capsule" frame on a white card.
+- Photo in a rounded frame on a white card (changed 2026-12-03 from a
+  capsule to a horizontal frame at the author's request, so the photo is
+  not cropped).
 - Small pill labels for section names ("ABOUT ME").
 - Lots of white space, centered intro text.
 
@@ -39,7 +41,6 @@ reused, so the site stays original (assignment rule).
 
 ## Open
 
-- Photo: not received yet. Until then the capsule stays empty in the
-  prototype; no stock or AI-generated photo will be used.
+- Photo: received 2026-12-03 (selfie by the author), shown uncropped.
 - The intro sentence in the mockup was drafted by AI and approved by the
   author on 2026-12-01.
