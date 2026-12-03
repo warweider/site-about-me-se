@@ -320,9 +320,19 @@ section.card {
 }
 
 .photo-capsule {
-  aspect-ratio: 3 / 1;
+  aspect-ratio: 3 / 4;
+  max-width: 360px;
+  margin: 0 auto;
   border-radius: 999px;
+  overflow: hidden;
   background: var(--capsule);
+}
+
+.photo-capsule img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .intro {
@@ -521,7 +531,7 @@ section.card {
   }
 
   .photo-capsule {
-    aspect-ratio: 2 / 1;
+    max-width: 260px;
   }
 }
 
