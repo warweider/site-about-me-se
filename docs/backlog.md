@@ -15,19 +15,19 @@ Priorities use MoSCoW (Must, Should, Could, Won't). IDs link to
 | 6 | Page template, navigation, all 6 pages (Home, About, Activities, Projects, Contact, Privacy) | FR-01, FR-04..FR-09, FR-14 | Must | Done (prototype) |
 | 7 | Build script: content/*.json to /kk/, /ru/, /en/ | FR-02, NFR-07 | Must | Done |
 | 8 | Language switcher keeping the current page | FR-03 | Must | Done |
-| 9 | Upload prototype to InfinityFree, check HTTPS | NFR-05 | Must | To do |
+| 9 | Upload prototype to InfinityFree, check HTTPS | NFR-05 | Must | Done (https://24b031615.freedev.app/, 2026-12-03) |
 
 ## Iteration 2 (4-6 Dec 2026): translation, quality, launch
 
 | # | Item | Links | Priority | Status |
 |---|------|-------|----------|--------|
-| 10 | Full kk and ru content, metadata, validation messages | FR-02, NFR-09 | Must | Done, waiting for author's review |
-| 11 | Contact form: client validation and mailto draft | FR-10, FR-11 | Should | To do |
-| 12 | Privacy statement in 3 languages | FR-12 | Must | To do |
-| 13 | Responsive layout and accessibility pass | NFR-01, NFR-03 | Must | To do |
-| 14 | Light/dark theme | FR-13 | Could | To do |
-| 15 | At least 12 tests, traceability table, manual test with another person | T6 | Must | In progress: 25 tests, report, security review done; manual test with another person to do |
-| 16 | Agentic code review and fixes | T7 | Must | To do |
+| 10 | Full kk and ru content, metadata, validation messages | FR-02, NFR-09 | Must | Done, approved by author 2026-12-03 |
+| 11 | Contact form: client validation and mailto draft | FR-10, FR-11 | Should | Done (tests T-16..T-19) |
+| 12 | Privacy statement in 3 languages | FR-12 | Must | Done (T-10) |
+| 13 | Responsive layout and accessibility pass | NFR-01, NFR-03 | Must | Done (W3C, contrast, keyboard; docs/testing) |
+| 14 | Light/dark theme | FR-13 | Could | Done (T-20, T-21) |
+| 15 | At least 12 tests, traceability table, manual test with another person | T6 | Must | In progress: 26 tests, report, security review done; manual test with another person to do |
+| 16 | Agentic code review and fixes | T7 | Must | In progress |
 | 17 | Final deploy, tag v1.0, reflection, submission files | T8 | Must | To do |
 
 ## Won't (this release)
