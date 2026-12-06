@@ -67,6 +67,14 @@ for (const lang of LANGS) {
       check('C7', rel, fs.existsSync(path.join(dist, lang, m[1])), `broken local link ${m[1]}`);
     }
 
+    // srcset files too (review R-09)
+    for (const m of html.matchAll(/srcset="([^"]+)"/g)) {
+      for (const part of m[1].split(',')) {
+        const f = part.trim().split(/\s+/)[0];
+        check('C7', rel, fs.existsSync(path.join(dist, lang, f)), `broken srcset ${f}`);
+      }
+    }
+
     check('C8', rel, !/\{\{/.test(html), 'unresolved placeholder');
 
     for (const m of html.matchAll(/<a [^>]*target="_blank"[^>]*>/g)) {
@@ -81,6 +89,12 @@ for (const page of PAGES) {
 }
 
 const entry = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
+// The entry page gets the same basic checks as the other pages (review R-09).
+check('C2', 'index.html', /<meta charset="utf-8">/i.test(entry) && /name="viewport"/.test(entry), 'charset or viewport missing');
+check('C4', 'index.html', (entry.match(/<h1[\s>]/g) || []).length === 1, 'must have exactly one h1');
+for (const m of entry.matchAll(/(?:href|src)="([^"#:?]+)"/g)) {
+  check('C7', 'index.html', fs.existsSync(path.join(dist, m[1])), `broken local link ${m[1]}`);
+}
 for (const lang of LANGS) {
   check('C7', 'index.html', entry.includes(`href="${lang}/index.html"`), `entry page has no link to ${lang}`);
 }

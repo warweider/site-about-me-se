@@ -19,8 +19,15 @@ const TYPES = {
 const port = Number(process.env.PORT) || 8080;
 
 http.createServer((req, res) => {
-  let file = path.join(dist, decodeURIComponent(new URL(req.url, 'http://localhost').pathname));
-  if (!file.startsWith(dist)) {
+  let file;
+  try {
+    file = path.join(dist, decodeURIComponent(new URL(req.url, 'http://localhost').pathname));
+  } catch {
+    res.writeHead(400).end(); // bad URL such as /%E0 (review R-08)
+    return;
+  }
+  // Only files inside dist/, not a sibling folder like dist-old/ (review R-08).
+  if (file !== dist && !file.startsWith(dist + path.sep)) {
     res.writeHead(403).end();
     return;
   }
