@@ -174,3 +174,16 @@ test('T-29 hreflang links are absolute URLs of the public site for kk, ru, en an
     assert.ok(html.includes(`<link rel="alternate" hreflang="x-default" href="${site}">`), `${lang}/${page} x-default`);
   }
 });
+
+test('T-30 animations: page transitions are on, and all motion stops for prefers-reduced-motion (NFR-03, NFR-08)', () => {
+  const css = fs.readFileSync(path.join(dist, 'css/style.css'), 'utf8');
+  assert.match(css, /@view-transition\s*{\s*navigation: auto;/, 'cross-page transition');
+  const reduced = css.slice(css.lastIndexOf('@media (prefers-reduced-motion: reduce)'));
+  assert.match(reduced, /@view-transition\s*{\s*navigation: none;/, 'page transition off');
+  assert.match(reduced, /animation: none !important;/, 'animations off');
+  assert.match(reduced, /transition: none !important;/, 'transitions off');
+  // Entrance animations must not hold a value after they end (would block hover).
+  for (const m of css.matchAll(/animation: [^;]*(rise-in|name-in|photo-in)[^;]*;/g)) {
+    assert.ok(m[0].includes('backwards'), m[0]);
+  }
+});
