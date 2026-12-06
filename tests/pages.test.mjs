@@ -86,15 +86,21 @@ test('T-10 privacy statement exists in every language and names localStorage (AC
   }
 });
 
-test('T-11 no private data on the site: no phone number, IIN or street address (NFR-04)', () => {
+test('T-11 no private data in pages (text and attributes) or content files: no phone, IIN, address, tel: link (NFR-04)', () => {
   const phone = /(\+7|8)[\s(-]*7\d{2}[\s)-]*\d{3}[\s-]*\d{2}[\s-]*\d{2}/;
   const iin = /\b\d{12}\b/;
   const address = /\b(ул\.|улица|көшесі|street|кв\.|apt\.)/i;
-  for (const { lang, page, html } of allPages()) {
-    const text = visibleText(html);
-    assert.ok(!phone.test(text), `${lang}/${page}: phone`);
-    assert.ok(!iin.test(text), `${lang}/${page}: IIN`);
-    assert.ok(!address.test(text), `${lang}/${page}: address`);
+  // Raw HTML, so meta, alt, aria-label and data-* attributes are scanned too (review R-05).
+  const sources = [
+    ...allPages().map(({ lang, page, html }) => ({ where: `${lang}/${page}`, text: html })),
+    { where: 'entry', text: readPage('index.html') },
+    ...['kk', 'ru', 'en', 'shared'].map((f) => ({ where: `content/${f}.json`, text: JSON.stringify(readJson(`content/${f}.json`)) })),
+  ];
+  for (const { where, text } of sources) {
+    assert.ok(!phone.test(text), `${where}: phone`);
+    assert.ok(!iin.test(text), `${where}: IIN`);
+    assert.ok(!address.test(text), `${where}: address`);
+    assert.ok(!/href="tel:/i.test(text), `${where}: tel link`);
   }
 });
 
