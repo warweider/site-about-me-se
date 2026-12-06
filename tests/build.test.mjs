@@ -59,3 +59,23 @@ test('T-03 text with HTML from content files is escaped, not run (NFR-05)', () =
   assert.ok(html.includes('&lt;script&gt;alert(1)&lt;/script&gt; &amp; &quot;quotes&quot;'));
   fs.rmSync(dir, { recursive: true, force: true });
 });
+
+test('T-27 placeholders inside content text stay plain text, also in lists (NFR-05, review R-03)', () => {
+  const dir = copyProject();
+  editJson(dir, 'en.json', (d) => { d.about.subjects[0].text = 'raw {{{icons.mail}}} and {{shared.email}}'; });
+  const result = build(dir);
+  assert.equal(result.status, 0, result.stderr);
+  const html = fs.readFileSync(path.join(dir, 'dist/en/about.html'), 'utf8');
+  assert.ok(!html.includes('raw <svg'), 'raw placeholder was filled in');
+  assert.ok(html.includes('raw &#123;&#123;&#123;icons.mail&#125;&#125;&#125;'), 'braces shown as text');
+  fs.rmSync(dir, { recursive: true, force: true });
+});
+
+test('T-28 build stops if a text is empty in one language (NFR-07, review R-04)', () => {
+  const dir = copyProject();
+  editJson(dir, 'ru.json', (d) => { d.contact.formNote = '  '; });
+  const result = build(dir);
+  assert.equal(result.status, 1);
+  assert.match(result.stderr, /content\/ru\.json has empty texts: contact\.formNote/);
+  fs.rmSync(dir, { recursive: true, force: true });
+});

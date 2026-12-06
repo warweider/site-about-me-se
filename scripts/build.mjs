@@ -47,7 +47,11 @@ function escapeHtml(value) {
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
+    .replace(/'/g, '&#39;')
+    // Braces too, so text from content can never become a {{placeholder}}
+    // in a later pass (review R-03).
+    .replace(/\{/g, '&#123;')
+    .replace(/\}/g, '&#125;');
 }
 
 function lookup(data, keyPath, where) {
@@ -91,6 +95,15 @@ function shape(value, prefix = '') {
   return [prefix];
 }
 
+// Paths of strings that are empty or only spaces (review R-04).
+function emptyKeys(value, prefix = '') {
+  if (typeof value === 'string') return value.trim() ? [] : [prefix];
+  if (value && typeof value === 'object') {
+    return Object.entries(value).flatMap(([k, v]) => emptyKeys(v, prefix ? `${prefix}.${k}` : k));
+  }
+  return [];
+}
+
 function checkSameKeys(texts) {
   const base = new Set(shape(texts.en));
   for (const lang of LANGS) {
@@ -100,6 +113,8 @@ function checkSameKeys(texts) {
     if (missing.length || extra.length) {
       throw new Error(`content/${lang}.json differs from en.json.\n  missing: ${missing.join(', ') || '-'}\n  extra: ${extra.join(', ') || '-'}`);
     }
+    const empty = emptyKeys(texts[lang]);
+    if (empty.length) throw new Error(`content/${lang}.json has empty texts: ${empty.join(', ')}`);
   }
 }
 
