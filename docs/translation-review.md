@@ -82,7 +82,6 @@ separate commits.
 
 ## 6. Known limitations
 
-- hreflang links are relative; absolute URLs are added after the public
-  address on InfinityFree is known.
+- hreflang links are absolute since 2026-12-06 (review R-07).
 - The entry page `/` shows all three languages at once and uses
   `lang="en"` on `<html>`; each language block has its own `lang`.

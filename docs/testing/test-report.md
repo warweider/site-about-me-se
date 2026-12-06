@@ -8,12 +8,13 @@ Version 0.1, 2026-12-03. Requirements: [../requirements.md](../requirements.md).
 npm test
 ```
 
-This builds the site, runs the 26 automated tests in `tests/` with the
+This builds the site, runs the 29 automated tests in `tests/` with the
 built-in Node test runner (`node:test`, Node 18+, no npm packages) and then
 runs the 540 page checks of `scripts/check.mjs`.
 
-Result on 2026-12-03 after the photo was added: **26 tests passed,
-0 failed; 543 checks passed, 0 failed.**
+Result on 2026-12-06 after the agentic review (T7): **29 tests passed,
+0 failed; 485 checks passed, 0 failed.** (543 before: 72 checks of relative
+hreflang links were replaced by test T-29 when the links became absolute.)
 
 ## 2. Automated tests
 
@@ -29,7 +30,7 @@ Result on 2026-12-03 after the photo was added: **26 tests passed,
 | T-08 | pages.test.mjs | Project links are HTTPS GitHub pages, new tab with `rel="noopener noreferrer"`, no empty links | AC-05, AC-06, FR-07 |
 | T-09 | pages.test.mjs | Contact page shows public email, GitHub, LinkedIn | FR-09 |
 | T-10 | pages.test.mjs | Privacy statement in every language, mentions localStorage, linked in footer | AC-10, FR-12 |
-| T-11 | pages.test.mjs | No phone number, IIN or street address in page text | NFR-04 |
+| T-11 | pages.test.mjs | No phone number, IIN, street address or tel: link in pages (text and attributes) or content files | NFR-04 |
 | T-12 | pages.test.mjs | No external scripts, inline event handlers or trackers | NFR-05 |
 | T-13 | pages.test.mjs | Home page with CSS, JS and the largest photo under 1 MB | NFR-06 |
 | T-14 | pages.test.mjs | Menu on every page links to all sections; menu button present | FR-14, NFR-02 |
@@ -44,6 +45,9 @@ Result on 2026-12-03 after the photo was added: **26 tests passed,
 | T-23 | scripts.test.mjs | Unknown saved language ignored | FR-03, NFR-05 |
 | T-24 | scripts.test.mjs | Menu opens and closes; Esc closes and returns focus | FR-14, AC-09 |
 | T-25 | pages.test.mjs | Every page has a Content-Security-Policy without unsafe-inline | NFR-05 |
+| T-27 | build.test.mjs | Placeholders inside content text stay plain text, also in lists (review R-03) | NFR-05 |
+| T-28 | build.test.mjs | Build stops if a text is empty in one language (review R-04) | NFR-07 |
+| T-29 | pages.test.mjs | hreflang links are absolute URLs for kk, ru, en and x-default (review R-07) | NFR-09 |
 | T-26 | pages.test.mjs | Home photo: local file, alt text in kk, ru, en, width and height set, phone and desktop sizes | NFR-03, NFR-06 |
 
 The scripts in `src/js` are run in a Node `vm` sandbox with a small fake DOM
@@ -150,4 +154,4 @@ with another person**.
   by the browser checks, not by `npm test`.
 - Texts in kk and ru are checked for presence, not for language quality;
   that is the author's review (docs/translation-review.md).
-- hreflang links are relative until the absolute URL is added.
+- hreflang links are absolute since the review (T-29).

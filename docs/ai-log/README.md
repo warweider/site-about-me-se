@@ -12,3 +12,4 @@ Tool: Claude Code (desktop app). Model: Claude Opus 5.5.
 | 6 | 2026-12-02 | Localization (T5) | [06-localization-t5.md](06-localization-t5.md) |
 | 7 | 2026-12-03 | Testing (T6) | [07-testing-t6.md](07-testing-t6.md) |
 | 8 | 2026-12-03 | Content answers and photo | [08-content-photo.md](08-content-photo.md) |
+| 9 | 2026-12-06 | Agentic code review (T7) | [09-review-t7.md](09-review-t7.md) |

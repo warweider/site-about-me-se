@@ -27,7 +27,7 @@ Priorities use MoSCoW (Must, Should, Could, Won't). IDs link to
 | 13 | Responsive layout and accessibility pass | NFR-01, NFR-03 | Must | Done (W3C, contrast, keyboard; docs/testing) |
 | 14 | Light/dark theme | FR-13 | Could | Done (T-20, T-21) |
 | 15 | At least 12 tests, traceability table, manual test with another person | T6 | Must | In progress: 26 tests, report, security review done; manual test with another person to do |
-| 16 | Agentic code review and fixes | T7 | Must | In progress |
+| 16 | Agentic code review and fixes | T7 | Must | Done (docs/review/agentic-review.md) |
 | 17 | Final deploy, tag v1.0, reflection, submission files | T8 | Must | To do |
 
 ## Won't (this release)
