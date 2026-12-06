@@ -100,7 +100,7 @@ const mermaid = (dir) => fs.readdirSync(path.join(root, dir)).filter((f) => f.en
 
 const subtitle = `<p>TSIS #01 — Vibe-Coded Personal Website, Software Engineering, KBTU</p>
 <p>Author: Akshabayev Emil</p><p>Public site: https://24b031615.freedev.app/</p>
-<p>Repository: https://github.com/warweider/site-about-me-se (release tag v1.0)</p>
+<p>Repository: https://github.com/warweider/site-about-me-se (release tag v1.1)</p>
 <p>Vibe coding tool: Claude Code (desktop app), model Claude Opus 5.5</p><p>Date: 2026-12-06</p>`;
 
 fs.mkdirSync(out, { recursive: true });

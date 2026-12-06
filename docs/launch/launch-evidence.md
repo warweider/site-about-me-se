@@ -5,8 +5,8 @@
 | Public URL (HTTPS) | https://24b031615.freedev.app/ |
 | Hosting | InfinityFree free plan, free subdomain `24b031615.freedev.app`, uploaded with the File Manager to `htdocs` |
 | First upload | 2026-12-03 |
-| Final release | 2026-12-06, git tag `v1.0` |
-| Final commit | see `git rev-list -n 1 v1.0` and 04_Demo.txt |
+| Final release | 2026-12-06, git tag `v1.0`; content update `v1.1` the same day (new activity texts) |
+| Final commit | see `git rev-list -n 1 v1.1` and 04_Demo.txt |
 | Repository | https://github.com/warweider/site-about-me-se |
 
 ## Release process
