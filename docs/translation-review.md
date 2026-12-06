@@ -85,3 +85,10 @@ separate commits.
 - hreflang links are absolute since 2026-12-06 (review R-07).
 - The entry page `/` shows all three languages at once and uses
   `lang="en"` on `<html>`; each language block has its own `lang`.
+
+## Update 2026-12-06 (v1.1)
+
+The author rewrote the three activity texts in Russian (football,
+volunteering, school events). The English and Kazakh versions were
+translated by the AI assistant from the author's Russian text; the author
+reviews them on the site. The number of strings did not change.

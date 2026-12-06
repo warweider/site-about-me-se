@@ -76,9 +76,9 @@
     "label": "Activities",
     "heading": "Hobbies and activities",
     "items": [
-      { "title": "Football", "text": "I play football and have taken part in national-level tournaments." },
-      { "title": "Volunteering", "text": "I volunteered at the Almaty Marathon twice." },
-      { "title": "School events", "text": "I helped run school events in Russian and Kazakh." }
+      { "title": "Football", "text": "I have played football since childhood and took part in national-level tournaments as a teenager. Now I play for fun with friends." },
+      { "title": "Volunteering", "text": "I volunteered at the Almaty Marathon twice. I supported the runners and gave information to all guests in three languages." },
+      { "title": "School events", "text": "I helped run school events in Russian and Kazakh. I was the host at these events." }
     ]
   },
   "projects": {

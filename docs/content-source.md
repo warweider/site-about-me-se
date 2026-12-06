@@ -39,12 +39,15 @@ Official Kazakh names (author, 2026-12-03): Бағдарламалау прин�
 
 ## Hobbies, achievements, extracurricular
 
-- Football: plays football and took part in national-level (republican)
-  tournaments. Publish only this wording (author's decision 2026-12-01).
-- Volunteer at the Almaty Marathon, twice, with certificates.
+- Football (author's wording, 2026-12-06): has played football since
+  childhood, took part in national-level (republican) tournaments as a
+  teenager, now plays for fun with friends.
+- Volunteer at the Almaty Marathon, twice, with certificates: supported the
+  runners and gave information to all guests in three languages.
   Years are not published (the site says "twice"). The certificate image is NOT published (contains name
   and possibly IDs).
-- Helped run school events in two languages: Russian and Kazakh.
+- Helped run school events in two languages, Russian and Kazakh, and was
+  the host at them.
 
 ## Projects (both are study projects)
 
