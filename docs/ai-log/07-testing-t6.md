@@ -41,4 +41,6 @@
 
 ## Author evaluation
 
-TO DO (author): run the manual test with another person and Lighthouse.
+The tests and the report were useful and I did not have to correct them.
+I ran the manual test with a classmate and Lighthouse myself on 2026-12-06
+(results in docs/testing/manual-test.md): all steps passed, Accessibility 100.

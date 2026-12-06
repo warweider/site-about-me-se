@@ -88,10 +88,11 @@ Notes:
   `'self'`. In a real browser the CSS, scripts and icons load and the console
   is empty (checked on localhost). The live URL cannot be given to the
   checker because InfinityFree shows a bot check to non-browser clients.
-- Lighthouse and axe-core were not run: they are not installed (no npm
-  dependencies by project rule), and loading axe-core from a CDN into the
-  page was not allowed in the AI session. The author can run Lighthouse in
-  Chrome DevTools (see the manual test, step M-12).
+- axe-core was not run: it is not installed (no npm dependencies by project
+  rule), and loading it from a CDN into the page was not allowed in the AI
+  session. Lighthouse was run by the author in Chrome DevTools on
+  2026-12-06: Performance 95, Accessibility 100, Best Practices 92; SEO was
+  not scored because of the host's redirect (manual test, step M-12).
 
 ## 4. Manual checks done by the AI agent (in the browser)
 
@@ -104,8 +105,10 @@ Notes:
 
 ## 5. Manual test with another person
 
-See [manual-test.md](manual-test.md). Status: **to be done by the author
-with another person**.
+See [manual-test.md](manual-test.md). Done on 2026-12-06 with a classmate
+on an iPhone 16 and a MacBook Air M5: **all steps M-01..M-13 passed**. No
+defects were found. One suggestion (more personal information) was not
+applied, because the author decides which facts are public.
 
 ## 6. Traceability matrix
 

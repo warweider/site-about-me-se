@@ -37,7 +37,7 @@ All kk texts are reviewed by the author (fluent in Kazakh).
 | M-02 | Font | All pages | System fonts of the visitor's device (Poppins dropped: no Cyrillic) | OS vendors | Not distributed by the site | Done |
 | M-03 | UI icons (menu, close, moon, sun, arrow, mail) | Header, buttons, links | Tabler Icons v3.19.0, src/icons/ | Paweł Kuna and contributors | MIT (src/icons/LICENSE) | Done |
 | M-04 | GitHub and LinkedIn logos | Contacts, footer | Tabler Icons v3.19.0 brand set, src/icons/ | Logos are trademarks of GitHub and LinkedIn | MIT (icon files); used only to link to the author's profiles | Done |
-| M-05 | Favicon "EA" initials | Browser tab | Made for this site | Author | Author's own | To do |
+| M-05 | Favicon "EA" initials | Browser tab | Made for this site | Author | Author's own | Not done (optional, left out of v1.0) |
 
 Not used on purpose: stock photos, AI-generated photos of the author,
 screenshots of team projects (other people's work and names may appear),
