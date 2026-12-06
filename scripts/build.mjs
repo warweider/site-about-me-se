@@ -160,10 +160,11 @@ function build() {
           current: l === lang ? ' aria-current="true"' : '',
         })),
         // hreflang links: every language version including this one, plus
-        // x-default pointing to the language entry page.
+        // x-default pointing to the language entry page. Absolute URLs, as
+        // search engines expect (review R-07).
         alternates: [
-          ...LANGS.map((l) => ({ code: l, href: `../${l}/${pageFile(page)}` })),
-          { code: 'x-default', href: '../index.html' },
+          ...LANGS.map((l) => ({ code: l, href: `${shared.siteUrl}${l}/${pageFile(page)}` })),
+          { code: 'x-default', href: shared.siteUrl },
         ],
         projectItems: t.projects.items.map((item) => ({ ...item, url: lookup(shared.projects, item.id, where) })),
         scripts: page === 'contact' ? '  <script src="../js/form.js"></script>' : '',
@@ -179,8 +180,8 @@ function build() {
     shared,
     entryDescription: LANGS.map((l) => texts[l].pages.index.description).join(' / '),
     alternates: [
-      ...LANGS.map((l) => ({ code: l, href: `${l}/index.html` })),
-      { code: 'x-default', href: 'index.html' },
+      ...LANGS.map((l) => ({ code: l, href: `${shared.siteUrl}${l}/index.html` })),
+      { code: 'x-default', href: shared.siteUrl },
     ],
     languages: LANGS.map((l) => ({
       code: l,

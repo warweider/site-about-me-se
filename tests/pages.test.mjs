@@ -163,3 +163,14 @@ test('T-26 home page photo is local, has alt text in every language and keeps it
   assert.ok(fs.statSync(path.join(dist, 'assets/photo-800.jpg')).size < 200 * 1024, 'phone size');
   assert.ok(fs.statSync(path.join(dist, 'assets/photo-1200.jpg')).size < 400 * 1024, 'desktop size');
 });
+
+test('T-29 hreflang links are absolute URLs of the public site for kk, ru, en and x-default (NFR-09, review R-07)', () => {
+  const site = readJson('content/shared.json').siteUrl;
+  assert.match(site, /^https:\/\/.+\/$/);
+  for (const { lang, page, html } of allPages()) {
+    for (const code of LANGS) {
+      assert.ok(html.includes(`<link rel="alternate" hreflang="${code}" href="${site}${code}/${page}.html">`), `${lang}/${page} -> ${code}`);
+    }
+    assert.ok(html.includes(`<link rel="alternate" hreflang="x-default" href="${site}">`), `${lang}/${page} x-default`);
+  }
+});
