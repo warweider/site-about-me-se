@@ -1,0 +1,22 @@
+TSIS #01 - Vibe-Coded Personal Website
+Author: Akshabayev Emil
+
+Source repository (public, no login needed):
+https://github.com/warweider/site-about-me-se
+
+Release tag:  v1.1  (https://github.com/warweider/site-about-me-se/tree/v1.1)
+Final commit: d4592b4037805325ffb32efbd676f39535777634
+Later commits contain only documents and submission files.
+
+In the repository:
+- README.md              overview, structure, commands, license
+- AGENTS.md              rules for AI coding agents
+- content/, src/         site source (texts in JSON, templates, CSS, JS)
+- scripts/, tests/       build, checks, 30 automated tests
+- docs/                  requirements, backlog, privacy, design, diagrams
+                         (Mermaid source in docs/design/diagrams), tests,
+                         reviews, AI log, launch evidence, reflection
+- submission/            the files of this submission
+
+The same source is attached as 02_Source.zip.
+Vibe coding tool: Claude Code (desktop app), model Claude Opus 5.5.
