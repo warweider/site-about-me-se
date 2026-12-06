@@ -34,7 +34,7 @@ English (en). Plain HTML, CSS and JavaScript. Hosted on InfinityFree.
   (Node 18+, no npm install needed).
 - `npm run check`: automated checks of dist/ (lang, metadata, one h1,
   language switcher, broken local links, rel on external links).
-- `npm test`: builds, runs the 29 tests in tests/ (node:test) and the
+- `npm test`: builds, runs the 30 tests in tests/ (node:test) and the
   checks; see docs/testing/test-report.md.
 - `npm run serve`: local preview of dist/ at http://localhost:8080/
   (development only; opening the files directly does not load CSS in every

@@ -36,10 +36,6 @@ Priorities use MoSCoW (Must, Should, Could, Won't). IDs link to
 
 ## Change notes per checkpoint
 
-| Checkpoint | Date | Feedback | What changed |
-|------------|------|----------|--------------|
-| #1 Requirements | TBD | TBD | TBD |
-| #2 Design | TBD | TBD | TBD |
-| #3 Prototype | TBD | TBD | TBD |
-| #4 Quality | TBD | TBD | TBD |
-| #5 Launch | TBD | TBD | TBD |
+Teacher checkpoint feedback was not recorded for this project, so this
+table is left out. Changes are traced through the AI log, the agentic
+review and the git history instead.

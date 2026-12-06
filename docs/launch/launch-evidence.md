@@ -20,13 +20,33 @@
 
 ## Deployed-site checks
 
-FINAL-CHECKS
+Checked on 2026-12-06 in a browser after the final upload (pages loaded
+with `?v=` to skip the host cache).
+
+| Check | Result |
+|-------|--------|
+| HTTPS on the public URL | Pass |
+| Entry page and 18 language pages open (6 pages × kk, ru, en) | Pass |
+| One h1 and the right `lang` on every page | Pass |
+| Absolute hreflang links (kk, ru, en, x-default) | Pass |
+| Photo on the home page in all three languages | Pass |
+| New CSS with page transitions and animations is served | Pass |
+| CSS, JS and images return 200 | Pass |
+| No sideways scrolling at 390 px (home kk, contact ru) | Pass |
+| Contact form, theme, language switcher | Tested on the built files (T-16..T-24); same files uploaded |
 
 ## Screenshots
 
 Taken from the public site after the final upload, in `submission/screenshots/`.
 
-SCREENSHOTS
+| File | Page | Size |
+|------|------|------|
+| 01-home-en-desktop.png | Home, English | desktop |
+| 02-about-ru-desktop.png | About, Russian | desktop |
+| 03-projects-kk-desktop.png | Projects, Kazakh | desktop |
+| 04-home-kk-mobile.png | Home, Kazakh | mobile |
+| 05-contact-ru-mobile.png | Contact, Russian | mobile |
+| 06-entry-language-choice.png | Entry page, language choice | desktop |
 
 ## Hosting limitations
 

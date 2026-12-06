@@ -8,11 +8,11 @@ Version 0.1, 2026-12-03. Requirements: [../requirements.md](../requirements.md).
 npm test
 ```
 
-This builds the site, runs the 29 automated tests in `tests/` with the
+This builds the site, runs the 30 automated tests in `tests/` with the
 built-in Node test runner (`node:test`, Node 18+, no npm packages) and then
-runs the 540 page checks of `scripts/check.mjs`.
+runs the 485 page checks of `scripts/check.mjs`.
 
-Result on 2026-12-06 after the agentic review (T7): **29 tests passed,
+Result on 2026-12-06 for release v1.0: **30 tests passed,
 0 failed; 485 checks passed, 0 failed.** (543 before: 72 checks of relative
 hreflang links were replaced by test T-29 when the links became absolute.)
 
@@ -48,6 +48,7 @@ hreflang links were replaced by test T-29 when the links became absolute.)
 | T-27 | build.test.mjs | Placeholders inside content text stay plain text, also in lists (review R-03) | NFR-05 |
 | T-28 | build.test.mjs | Build stops if a text is empty in one language (review R-04) | NFR-07 |
 | T-29 | pages.test.mjs | hreflang links are absolute URLs for kk, ru, en and x-default (review R-07) | NFR-09 |
+| T-30 | pages.test.mjs | Page transitions and entrance animations exist and are turned off for `prefers-reduced-motion` | NFR-03 |
 | T-26 | pages.test.mjs | Home photo: local file, alt text in kk, ru, en, width and height set, phone and desktop sizes | NFR-03, NFR-06 |
 
 The scripts in `src/js` are run in a Node `vm` sandbox with a small fake DOM
