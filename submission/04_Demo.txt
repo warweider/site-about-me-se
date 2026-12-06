@@ -1,0 +1,28 @@
+TSIS #01 - Vibe-Coded Personal Website
+Author: Akshabayev Emil
+
+Public URL (HTTPS): https://24b031615.freedev.app/
+Repository:         https://github.com/warweider/site-about-me-se
+Release tag:        v1.0
+Final commit:       7107bff03ec04344d10b7afb796d0c5971c2f948
+Launch date:        2026-12-06
+Vibe coding tool:   Claude Code (desktop app), model Claude Opus 5.5
+
+Login: none. The site is public and needs no account or credentials.
+
+How to run locally (Node 18+, no npm install):
+  npm test        build + 30 tests + 485 page checks
+  npm run serve   preview at http://localhost:8080/
+
+Known limitations:
+- The contact form does not send mail from the server (free hosting);
+  it opens a draft in the visitor's email app.
+- InfinityFree shows a JavaScript bot check to non-browser clients
+  (curl, online validators); open the URL in a normal browser.
+- Pages are cached up to 30 days; after an update, reload or use a
+  private window.
+- Security headers can only be set with a CSP meta tag; header-only
+  protections (e.g. clickjacking) are not active.
+- Page transitions work only in browsers with cross-document View
+  Transitions (Chrome/Edge 126+, Safari 18.2+); others open pages normally.
+- The free subdomain contains the student ID.
