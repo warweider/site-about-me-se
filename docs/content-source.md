@@ -42,7 +42,7 @@ Official Kazakh names (author, 2026-12-03): Бағдарламалау прин�
 - Football: plays football and took part in national-level (republican)
   tournaments. Publish only this wording (author's decision 2026-12-01).
 - Volunteer at the Almaty Marathon, twice, with certificates.
-  TO CONFIRM: years. The certificate image is NOT published (contains name
+  Years are not published (the site says "twice"). The certificate image is NOT published (contains name
   and possibly IDs).
 - Helped run school events in two languages: Russian and Kazakh.
 

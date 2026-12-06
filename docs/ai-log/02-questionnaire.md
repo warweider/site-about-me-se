@@ -31,4 +31,5 @@ needed before the first prototype.
 
 ## Author evaluation
 
-TO DO (author).
+Accepted: the author answered the questionnaire and later the open
+questions; every fact on the site comes from these answers.

@@ -27,4 +27,3 @@
 - Rejected: AI's recommended option B. Reason: the author preferred a light,
   minimal style from their own reference.
 - Accepted: simplified layout, self-hosted font, intro sentence.
-- TO DO (author): add your own words here before submission.

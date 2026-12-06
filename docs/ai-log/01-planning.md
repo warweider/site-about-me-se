@@ -6,9 +6,10 @@
 
 ## Prompt
 
-The exact prompt was written in an earlier session whose files were not
-carried over. TO DO (author): paste the exact original prompt and the full
-response from that chat here before submission.
+The planning chat took place in an earlier session whose transcript was not
+kept; only its result (a context handoff) was carried into this project.
+The exact prompts and complete responses of the 8 exchanges that were kept
+are in docs/ai-evidence/exchanges.md (03_AI_Evidence.pdf).
 
 ## Response summary
 
@@ -19,4 +20,7 @@ and a 6-day plan (1-6 Dec).
 
 ## Author evaluation
 
-TO DO (author): what was accepted, changed or rejected, and why.
+Accepted the overall plan (static site, one folder per language, mailto
+form, 6-day plan). Changed later: the design direction (exchange 3) and the
+font (exchange 5). The daily plan slipped: there were no commits on 4 and 5
+December; the work continued on 6 December.

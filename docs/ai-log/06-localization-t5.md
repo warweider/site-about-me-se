@@ -32,5 +32,5 @@
 
 ## Author evaluation
 
-TO DO (author): review the Kazakh and Russian texts using the checklist in
-docs/translation-review.md.
+The author reviewed all texts in kk, ru and en and approved them on
+2026-12-03, giving the official Kazakh subject names.

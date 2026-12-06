@@ -41,5 +41,6 @@ confirms DD-02 (mailto form).
 
 ## Author evaluation
 
-TO DO (author). Candidates for T7: accepted (build script, form
-validation), corrected (Poppins font), rejected (option B design, exchange 3).
+Accepted: the build script, the form validation and the language
+switcher. Corrected: the Poppins font (no Cyrillic), replaced by system
+fonts. Rejected earlier: the AI's recommended design option B (exchange 3).

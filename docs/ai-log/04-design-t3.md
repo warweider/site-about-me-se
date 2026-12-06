@@ -32,5 +32,7 @@ AI produced, in separate commits:
 
 ## Author evaluation
 
-TO DO (author): did the page split (About = education + subjects + plans)
-match what you want? Anything accepted, changed or rejected?
+Accepted: the author approved the sitemap and moved on to T4 ("давай
+переходить к T4"). Changed later at the author's request: the logo text
+("EA" instead of "Emil A.") and the photo frame (horizontal instead of a
+capsule).
